@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://shaheer-portfolio-js.netlify.app"><img src="https://img.shields.io/badge/Portfolio-shaheer--portfolio--js.netlify.app-f2f2f0?style=for-the-badge&labelColor=060606" alt="Portfolio"></a>
+  <a href="https://shaheer.fyrehub.in"><img src="https://img.shields.io/badge/Portfolio-shaheer.fyrehub.in-f2f2f0?style=for-the-badge&labelColor=060606" alt="Portfolio"></a>
   <a href="mailto:shaheer00011011@gmail.com"><img src="https://img.shields.io/badge/Email-shaheer00011011%40gmail.com-f2f2f0?style=for-the-badge&labelColor=060606&logo=gmail&logoColor=f2f2f0" alt="Email"></a>
 </p>
 
