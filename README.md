@@ -136,4 +136,4 @@ React, Next.js and TypeScript up front; Node.js, Express and Python behind. Ever
 
 ### Have a product to build or a role to fill?
 
-Send a note to **[shaheer00011011@gmail.com](mailto:shaheer00011011@gmail.com)** and I'll get back to you, or see the work at **[shaheer-portfolio-js.netlify.app](https://shaheer-portfolio-js.netlify.app)**.
+Send a note to **[shaheer00011011@gmail.com](mailto:shaheer00011011@gmail.com)** and I'll get back to you, or see the work at **[shaheer.fyrehub.in](https://shaheer.fyrehub.in)**.
