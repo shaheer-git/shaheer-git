@@ -32,11 +32,11 @@ React, Next.js and TypeScript up front; Node.js, Express and Python behind. Ever
 
 | | Project | What it is | |
 | :-- | :-- | :-- | :-- |
-| `01` | **Arches CRM** | Multi-tenant CRM for real-time lead tracking: workspaces, lead pipelines and analytics, from the React and Next.js interface to the Node.js REST layer. Optimised hooks and memoisation lifted data-handling efficiency by 45%. | [**Open ↗**](https://app.archescrm.com/sign-in) |
-| `02` | **OwnClinic** | Clinic management for OPD clinics in India: booking by link or QR, token and live-queue boards, e-prescriptions in three languages, GST billing and WhatsApp reminders. | [**Visit ↗**](https://ownclinic.in/) |
-| `03` | **GOAT Gaming Café** | Site for a gaming café with high-end PCs, consoles, a racing simulator and a streaming room: services, gallery, franchise enquiries and reviews. | [**Visit ↗**](https://www.goatgamingcafe.in/) |
-| `04` | **FyreHub** | Creative and digital-marketing agency: services from branding to motion graphics, a social-media portfolio and a get-started funnel. | [**Visit ↗**](https://fyrehub.in/) · [Code](https://github.com/shaheer-git/FyreHub) |
-| `05` | **EzyScrap** | Vehicle scrapping made simple: instant quotes, call-back form, appointment booking and free doorstep pickup. | [**Visit ↗**](https://ezyscrap.netlify.app/) |
+| `01` | **Arches CRM** | Multi-tenant CRM for real-time lead tracking: workspaces, lead pipelines and analytics, from the React and Next.js interface to the Node.js REST layer. Optimised hooks and memoisation lifted data-handling efficiency by 45%. | [**Open&nbsp;↗**](https://app.archescrm.com/sign-in) |
+| `02` | **OwnClinic** | Clinic management for OPD clinics in India: booking by link or QR, token and live-queue boards, e-prescriptions in three languages, GST billing and WhatsApp reminders. | [**Visit&nbsp;↗**](https://ownclinic.in/) |
+| `03` | **GOAT Gaming Café** | Site for a gaming café with high-end PCs, consoles, a racing simulator and a streaming room: services, gallery, franchise enquiries and reviews. | [**Visit&nbsp;↗**](https://www.goatgamingcafe.in/) |
+| `04` | **FyreHub** | Creative and digital-marketing agency: services from branding to motion graphics, a social-media portfolio and a get-started funnel. | [**Visit&nbsp;↗**](https://fyrehub.in/) · [Code](https://github.com/shaheer-git/FyreHub) |
+| `05` | **EzyScrap** | Vehicle scrapping made simple: instant quotes, call-back form, appointment booking and free doorstep pickup. | [**Visit&nbsp;↗**](https://ezyscrap.netlify.app/) |
 
 <details>
   <summary><b>Also built</b></summary>
